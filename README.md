@@ -1,19 +1,19 @@
-Salom, men Behruz 👋
+Hi, I'm Behruz 👋
 
-Men Data Science yo'nalishidagi mutaxassisman.
+I'm a Data Science specialist.
 
- 🛠 Texnologiyalar
-- Til: Python.
-- Kutubxonalar: Pandas, NumPy, Matplotlib.
-- Vositalar: Git, GitHub
+🛠 Technologies
+- **Language:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib
+- **Tools:** Git, GitHub
 
- 📚 Hozir o'rganayapman
+ 📚 Currently Learning
 - Machine Learning
-- Ma'lumotlarni vizualizatsiya qilish
+- Data Visualization
 
-📂 Loyihalarim
-Tez orada qo'shiladi.
+ 📂 Projects
+Coming soon.
 
- 📫 Aloqa
+ 📫 Contact
 - Telegram: @behruz_code
-- Email: togilboyevbehruz@email.com
+- Email: togilboyevbehruz@gmail.com
