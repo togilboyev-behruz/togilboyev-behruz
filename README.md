@@ -16,4 +16,4 @@ Coming soon.
 
 ## 📫 Contact
 - Telegram: @behruz_code
-- Email: togilboyevbehruz@email.com
+- Email: togilboyevbehruz@gmail.com
